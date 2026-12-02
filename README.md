@@ -1,26 +1,26 @@
 <h3>Featured projects</h3>
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <a href="https://patrykborowiec.com/projects/szaszki">
-        <img src="https://patrykborowiec.com/photos/szaszki-banner.webp" alt="Szaszki">
-      </a>
-      <b>Szaszki</b><br>
-      <sub>Real-time multiplayer card chess · .NET 10, Vue 3, Rust</sub>
+        <img src="https://patrykborowiec.com/icons/szaszki.svg" width="48" height="48" alt="Szaszki"><br>
+        <b>Szaszki</b>
+      </a><br>
+      <sub>Real-time multiplayer card chess<br>.NET 10 · Vue 3 · Rust</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <a href="https://patrykborowiec.com/projects/embr">
-        <img src="https://patrykborowiec.com/photos/embr-banner.png" alt="Embr">
-      </a>
-      <b>Embr</b><br>
-      <sub>Food & training tracker · ASP.NET Core, React, Expo</sub>
+        <img src="https://patrykborowiec.com/icons/embr.svg" width="48" height="48" alt="Embr"><br>
+        <b>Embr</b>
+      </a><br>
+      <sub>Food & training tracker<br>ASP.NET Core · React · Expo</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <a href="https://patrykborowiec.com/projects/authestra">
-        <img src="https://patrykborowiec.com/photos/authestra-banner.webp" alt="Authestra">
-      </a>
-      <b>Authestra</b><br>
-      <sub>Self-hosted OIDC / OAuth2 identity provider · Go, PostgreSQL</sub>
+        <img src="https://i.imgur.com/QmOuaEM.png" width="48" height="48" alt="Authestra"><br>
+        <b>Authestra</b>
+      </a><br>
+      <sub>Self-hosted OIDC / OAuth2 provider<br>Go · PostgreSQL</sub>
     </td>
   </tr>
 </table>
